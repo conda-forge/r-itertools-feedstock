@@ -3,7 +3,7 @@
 
 package:
   name: r-itertools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b69b0781318e175532ad2d4f2840553bade9637e04de215b581704b5635c45d3
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
